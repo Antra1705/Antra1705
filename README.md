@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-🔭 I’m currently working on contributing to open source via GSSoC + building a data/ML project<br>👯 I’m looking to collaborate on Data science or full stack projects with real-world impact<br>🤝 I’m looking for help with Best practices in ML workflows and writing cleaner Python code<br>🌱 I’m currently learning  Python, data science libraries (pandas, NumPy, scikit-learn)<br>💬 Ask me about Getting started with open source, data science as a beginner<br>⚡ Fun fact My best debugging happens after midnight
+🔭 I’m currently working on contributing to open source via GSoC + building a data/ML project<br>👯 I’m looking to collaborate on Data science or full stack projects with real-world impact<br>🤝 I’m looking for help with Best practices in ML workflows and writing cleaner Python code<br>🌱 I’m currently learning  Python, data science libraries (pandas, NumPy, scikit-learn)<br>💬 Ask me about Getting started with open source, data science as a beginner<br>⚡ Fun fact My best debugging happens after midnight
 
 
 ## 🌐 Socials:
